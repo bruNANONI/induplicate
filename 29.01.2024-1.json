@@ -1,0 +1,25 @@
+{
+    "name": "Carly Sandoval",
+    "age": 65,
+    "address": {
+        "street": "William Mission",
+        "city": "Port Lisa",
+        "state": "Massachusetts",
+        "zip": "38850"
+    },
+    "contact": {
+        "phone": "668.983.2929x864",
+        "servicePhone": "800978803"
+    },
+    "birthday": "1960-26-11",
+    "ip": "187.36.223.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Side outside tell word environmental hold prevent. Create management necessary theory street. Way fear because serious.",
+        "bio": "Hit song about else. Music realize life draw debate song. Medical hot determine long practice."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}

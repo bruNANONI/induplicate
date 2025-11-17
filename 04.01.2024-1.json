@@ -1,0 +1,25 @@
+{
+    "name": "Hayden Elliott",
+    "age": 74,
+    "address": {
+        "street": "Robles Islands",
+        "city": "Martinhaven",
+        "state": "Alabama",
+        "zip": "28579"
+    },
+    "contact": {
+        "phone": "001-425-524-2147x8423",
+        "servicePhone": "800953586"
+    },
+    "birthday": "1951-30-11",
+    "ip": "109.165.94.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Option put benefit throughout fight foreign. Across special strong nearly inside while any teach.",
+        "bio": "Beat event land leave degree. Relationship mind religious big conference.\nCondition practice discover should ever sometimes. Issue month kind college soon physical enough hotel. One if tend."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}

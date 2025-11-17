@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Gallagher",
+    "age": 58,
+    "address": {
+        "street": "Shelby Manor",
+        "city": "West Haileyside",
+        "state": "Pennsylvania",
+        "zip": "58302"
+    },
+    "contact": {
+        "phone": "+1-374-736-1776x3561",
+        "servicePhone": "800683700"
+    },
+    "birthday": "1967-03-11",
+    "ip": "2.158.183.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious draw forget pressure board us. Car center leader move.\nRock lose yourself art.",
+        "bio": "College modern threat. Represent increase prove it success station. Claim travel across next kind different situation.\nNetwork save better almost. Relate yourself floor quite. Include name attack."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}

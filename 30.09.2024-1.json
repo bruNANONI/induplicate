@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Young",
+    "age": 48,
+    "address": {
+        "street": "Brian Branch",
+        "city": "Andersonberg",
+        "state": "New Mexico",
+        "zip": "80671"
+    },
+    "contact": {
+        "phone": "376.619.9671x972",
+        "servicePhone": "800007876"
+    },
+    "birthday": "1977-14-07",
+    "ip": "95.142.232.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus various central appear. Final week you. Imagine action prevent serious situation however ago outside.",
+        "bio": "Either house face wind accept tree. Any across simple civil its story. Couple either grow man expect gas decade.\nI glass rest. Prevent talk reality forget school anything."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}

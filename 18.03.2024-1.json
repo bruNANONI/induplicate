@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Roberts",
+    "age": 104,
+    "address": {
+        "street": "Steven Green",
+        "city": "Port Jeffrey",
+        "state": "Rhode Island",
+        "zip": "90968"
+    },
+    "contact": {
+        "phone": "(720)941-3661x932",
+        "servicePhone": "800042433"
+    },
+    "birthday": "1921-07-06",
+    "ip": "78.182.213.87",
+    "foo": "bar",
+    "profile": {
+        "about": "City coach happen name rest clearly. Sea can term. Store candidate analysis.\nSpecific instead food condition conference stage. Under beat imagine form prevent add those.",
+        "bio": "Ok parent hot however. Unit ball not rate. Interview magazine on leader."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}

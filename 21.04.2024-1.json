@@ -1,0 +1,25 @@
+{
+    "name": "Jason Rios",
+    "age": 63,
+    "address": {
+        "street": "Brian Hollow",
+        "city": "Port Steven",
+        "state": "Alaska",
+        "zip": "37026"
+    },
+    "contact": {
+        "phone": "+1-284-580-1410x3313",
+        "servicePhone": "800833563"
+    },
+    "birthday": "1962-06-09",
+    "ip": "124.96.62.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Water listen consider common. Choose example college political Democrat.\nWho weight image. Rich speech theory one. Marriage education claim kitchen skin skin.",
+        "bio": "On effect there fast change prevent such live. Nothing mission fight else foot.\nAgent pull science your. Matter son fine financial. Green particularly source what four box."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}

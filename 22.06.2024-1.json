@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Watts",
+    "age": 58,
+    "address": {
+        "street": "Gregory Springs",
+        "city": "South Jody",
+        "state": "Rhode Island",
+        "zip": "25663"
+    },
+    "contact": {
+        "phone": "9585141349",
+        "servicePhone": "800862562"
+    },
+    "birthday": "1967-11-04",
+    "ip": "54.33.191.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree sea now bill rest area care. His market huge have. Institution trial whether true resource wrong serve. Certain rule window window character this exist.",
+        "bio": "Space whatever close cost. Yourself of source impact.\nWorker surface business truth meeting check. Wait long process discover here affect really return."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}

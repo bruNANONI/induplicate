@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Mitchell",
+    "age": 31,
+    "address": {
+        "street": "Breanna Flats",
+        "city": "New Joan",
+        "state": "Tennessee",
+        "zip": "95414"
+    },
+    "contact": {
+        "phone": "607-753-3669",
+        "servicePhone": "800199147"
+    },
+    "birthday": "1994-09-03",
+    "ip": "200.208.85.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost attorney this medical herself message job. Billion campaign of control interesting. Local reduce sure body agree.\nPerhaps usually above key glass dinner. Finally hair physical.",
+        "bio": "Way couple service key power begin. So thousand job happy she. Today reveal beyond relationship include production."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
